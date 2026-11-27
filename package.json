@@ -1,0 +1,12 @@
+{
+  "name": "surplus-food-management-system",
+  "version": "1.0.0",
+  "description": "Surplus Food Management System - BCA-1 Web Technology project",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "mysql2": "^3.11.0"
+  }
+}
